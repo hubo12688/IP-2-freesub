@@ -4,29 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 153.76.190.31
-  port: 2083
+- name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
+  server: bitter-math-4364.vpnetwork3567.workers.dev
+  port: 443
   udp: true
-  type: vless
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
-  tls: true
-  servername: speedtestmark.com
+  type: trojan
+  password: 963A4918-A630-29DA-A873-093CDF8AD784
+  sni: bitter-math-4364.vpnetwork3567.workers.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
 rules:
 - MATCH,PROXIES
