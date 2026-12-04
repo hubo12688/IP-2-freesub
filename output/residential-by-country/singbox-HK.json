@@ -8,10 +8,22 @@
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
       "server": "203.198.86.142",
       "server_port": 443,
-      "password": "20f87b02-0eaa-11eb-8684-f23c913c8d2b",
+      "password": "336501b6-51d2-11ee-a993-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com",
+        "server_name": "25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+      "server": "119.236.249.180",
+      "server_port": 443,
+      "password": "e3fdbd22-8c17-11ee-ace4-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com",
         "insecure": false
       }
     },
@@ -20,14 +32,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
