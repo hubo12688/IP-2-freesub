@@ -4,22 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.17.0.1",
-      "server_port": 8443,
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇧🇿 BZ 01 - xiaohe",
+      "server": "104.21.26.207",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
       "tls": {
         "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz",
-        "insecure": false
+        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/lMnsZUN4/",
+        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
         "headers": {
-          "Host": "v2ray1.dozapp.xyz"
+          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
         }
       }
     },
@@ -28,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇧🇿 BZ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇧🇿 BZ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
