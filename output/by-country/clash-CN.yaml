@@ -5,14 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇳 CN 01 - xiaohe
-  server: 27.42.148.3
-  port: 22222
-  udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-- name: 🇨🇳 CN 02 - xiaohe
   server: 39.108.113.127
   port: 10086
   udp: true
@@ -23,6 +15,20 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇨🇳 CN 02 - xiaohe
+  server: 172.66.44.42
+  port: 443
+  udp: true
+  type: vless
+  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  tls: true
+  servername: guduz-tmvr.fggf2026.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+    headers:
+      Host: guduz-tmvr.fggf2026.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
