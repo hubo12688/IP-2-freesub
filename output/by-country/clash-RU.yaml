@@ -18,31 +18,24 @@ proxies:
   servername: www.netlify.com
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 82.24.145.129
-  port: 443
+  server: 188.130.233.23
+  port: 8506
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
-    short-id: 44c5c40fa91e2b97
-  servername: bcd707t.es21.yarrowly.pics
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 168.113.187.116
-  port: 443
-  udp: true
-  type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: files.vpvi.store
+  servername: loravu.karzino-connected.com
   skip-cert-verify: false
-  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 185.86.145.118
+  server: smallyak.com
   port: 2053
   udp: true
   type: vless
@@ -53,24 +46,7 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-    headers:
-      Host: smallyak.com
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -95,7 +71,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,6 +81,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 rules:
 - MATCH,PROXIES
