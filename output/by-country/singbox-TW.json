@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - xiaohe",
-      "server": "136.176.200.15",
+      "server": "136.176.200.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
-      "server": "136.176.200.8",
-      "server_port": 1270,
+      "server": "136.176.200.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -48,12 +48,12 @@
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
-      "server": "vpn-tw-002.fastervpn.world",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world",
+        "server_name": "160.187.100.109",
         "insecure": true
       }
     },
@@ -65,8 +65,27 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3",
+        "server_name": "https://t.me/wangcai2",
         "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
+      "server": "zephyr-tw2.bpca2026.top",
+      "server_port": 443,
+      "password": "6327b57c-699b-408f-ae67-e5bcca6a29d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "zephyr-tw2.bpca2026.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "zephyr-tw2.bpca2026.top"
+        }
       }
     },
     {
@@ -79,7 +98,8 @@
         "🇹🇼 中国台湾 (Taiwan) 03 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe"
       ]
     },
     {
@@ -91,7 +111,8 @@
         "🇹🇼 中国台湾 (Taiwan) 03 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
