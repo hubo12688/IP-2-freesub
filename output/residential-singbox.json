@@ -24,36 +24,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21037,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
-      "server": "zhilegelian2.bpca2026.top",
-      "server_port": 443,
-      "password": "426c7116-e852-419a-96da-2a431e965134",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhilegelian2.bpca2026.top",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - xiaohe",
+      "tag": "🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -63,7 +35,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -79,9 +51,7 @@
         "auto",
         "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - xiaohe"
+        "🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe"
       ]
     },
     {
@@ -90,9 +60,7 @@
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - xiaohe"
+        "🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
