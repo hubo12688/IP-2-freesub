@@ -39,7 +39,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -49,8 +49,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 05 - xiaohe",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe",
       "server": "172.111.130.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -71,19 +84,6 @@
     },
     {
       "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe",
-      "server": "172.111.130.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 07 - xiaohe",
       "server": "172.111.130.15",
       "server_port": 11371,
@@ -98,8 +98,8 @@
     {
       "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaohe",
-      "server": "172.111.130.8",
-      "server_port": 1270,
+      "server": "172.111.130.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
