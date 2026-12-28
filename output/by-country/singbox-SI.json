@@ -5,22 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe",
-      "server": "82.41.188.192",
+      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe",
+      "server": "157.90.163.56",
       "server_port": 443,
-      "uuid": "71200edc-e9b3-427c-bb41-e0fee2e09e99",
-      "flow": "xtls-rprx-vision",
+      "uuid": "fc66f21f-419c-41ff-8753-2c4c96a29dfd",
       "tls": {
         "enabled": true,
-        "server_name": "291376t.by3.yarrowly.pics",
+        "server_name": "nam.node-37.ir",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PEXapkVQZ3gC9Clh17uVr5ONfRHbkWir6Rti-nI5gwc",
-          "short_id": "9837aeed12902f31"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "nam.node-37.ir"
         }
       }
     },
@@ -29,14 +30,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe"
+        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe"
+        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
