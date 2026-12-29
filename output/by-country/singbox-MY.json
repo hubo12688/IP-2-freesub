@@ -12,12 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 02 - xiaohe",
-      "server": "47.250.135.244",
-      "server_port": 10000,
-      "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
-      "security": "auto"
+      "server": "151.244.14.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -28,17 +28,22 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇲🇾 马来西亚 (Malaysia) 04 - xiaohe",
-      "server": "151.244.14.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "152.233.3.33",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
       "tag": "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe",
-      "server": "152.233.3.33",
+      "server": "151.244.14.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -83,17 +88,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "trojan",
       "tag": "🇲🇾 马来西亚 (Malaysia) 08 - xiaohe",
-      "server": "151.244.14.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "47.250.84.25",
+      "server_port": 443,
+      "password": "5931134d1cde66bf83a54acdfebe7ab2",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "47.250.84.25",
+        "insecure": true
       }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 09 - xiaohe",
+      "server": "47.250.135.244",
+      "server_port": 10000,
+      "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
+      "security": "auto"
     },
     {
       "type": "selector",
@@ -107,7 +119,8 @@
         "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 06 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 07 - xiaohe",
-        "🇲🇾 马来西亚 (Malaysia) 08 - xiaohe"
+        "🇲🇾 马来西亚 (Malaysia) 08 - xiaohe",
+        "🇲🇾 马来西亚 (Malaysia) 09 - xiaohe"
       ]
     },
     {
@@ -121,7 +134,8 @@
         "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 06 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 07 - xiaohe",
-        "🇲🇾 马来西亚 (Malaysia) 08 - xiaohe"
+        "🇲🇾 马来西亚 (Malaysia) 08 - xiaohe",
+        "🇲🇾 马来西亚 (Malaysia) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
