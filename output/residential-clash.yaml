@@ -12,7 +12,46 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
-  server: 1.165.0.22
+  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
+    short-id: afefc2e3
+  servername: www.blender.org
+  client-fingerprint: edge
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  server: 218.38.146.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: oM7hQ5fAGlO5ZXu8S_3LhlKViIVatet-OROLFBrLdAk
+    short-id: a9c59bbc
+  servername: www.mathworks.com
+  client-fingerprint: firefox
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
+  server: ercefigyhlynzpzaax.ffssslsonline.buzz
   port: 443
   udp: true
   type: vless
@@ -24,6 +63,19 @@ proxies:
     short-id: 586d97f1697041
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
+  server: 103.225.22.54
+  port: 56780
+  udp: true
+  type: vmess
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +83,10 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +94,9 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
